@@ -1,0 +1,73 @@
+{
+	"geode": "v6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "user.input-keys-display",
+	"name": "Input Keys Display",
+	"version": "v1.0.0",
+	"developer": "user",
+	"description": "Zeigt Tasten für Springen und Platformer-Gehen an, inkl. zweitem Spieler und Druck-Balken.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Anzeige aktiv",
+			"default": true
+		},
+		"opacity": {
+			"type": "float",
+			"name": "Deckkraft",
+			"default": 1.0,
+			"min": 0.1,
+			"max": 1.0,
+			"control": { "input": true, "slider": true }
+		},
+		"rise-time": {
+			"type": "float",
+			"name": "Balken: Zeit bis voll (Sek.)",
+			"description": "So lange dauert es, bis der Balken beim Halten ganz oben ist.",
+			"default": 1.0,
+			"min": 0.1,
+			"max": 5.0,
+			"control": { "input": true, "slider": true }
+		},
+		"fade-time": {
+			"type": "float",
+			"name": "Balken: Ausblendzeit (Sek.)",
+			"description": "So lange bleibt der Balken nach dem Loslassen sichtbar, bis er verschwindet.",
+			"default": 0.8,
+			"min": 0.1,
+			"max": 5.0,
+			"control": { "input": true, "slider": true }
+		},
+
+		"p1-position": {
+			"type": "string",
+			"name": "Spieler 1: Position",
+			"default": "Unten Links",
+			"one-of": ["Unten Links", "Unten Mitte", "Unten Rechts", "Mitte Links", "Mitte", "Mitte Rechts", "Oben Links", "Oben Mitte", "Oben Rechts"]
+		},
+		"p1-offset-x": { "type": "float", "name": "Spieler 1: Versatz X", "default": 0.0, "min": -500.0, "max": 500.0, "control": { "input": true } },
+		"p1-offset-y": { "type": "float", "name": "Spieler 1: Versatz Y", "default": 0.0, "min": -500.0, "max": 500.0, "control": { "input": true } },
+		"p1-scale": { "type": "float", "name": "Spieler 1: Größe", "default": 1.0, "min": 0.3, "max": 3.0, "control": { "input": true, "slider": true } },
+		"p1-left-label": { "type": "string", "name": "Spieler 1: Taste Links", "default": "A" },
+		"p1-jump-label": { "type": "string", "name": "Spieler 1: Taste Sprung", "default": "W" },
+		"p1-right-label": { "type": "string", "name": "Spieler 1: Taste Rechts", "default": "D" },
+
+		"p2-position": {
+			"type": "string",
+			"name": "Spieler 2: Position",
+			"default": "Unten Rechts",
+			"one-of": ["Unten Links", "Unten Mitte", "Unten Rechts", "Mitte Links", "Mitte", "Mitte Rechts", "Oben Links", "Oben Mitte", "Oben Rechts"]
+		},
+		"p2-offset-x": { "type": "float", "name": "Spieler 2: Versatz X", "default": 0.0, "min": -500.0, "max": 500.0, "control": { "input": true } },
+		"p2-offset-y": { "type": "float", "name": "Spieler 2: Versatz Y", "default": 0.0, "min": -500.0, "max": 500.0, "control": { "input": true } },
+		"p2-scale": { "type": "float", "name": "Spieler 2: Größe", "default": 1.0, "min": 0.3, "max": 3.0, "control": { "input": true, "slider": true } },
+		"p2-left-label": { "type": "string", "name": "Spieler 2: Taste Links", "default": "Left" },
+		"p2-jump-label": { "type": "string", "name": "Spieler 2: Taste Sprung", "default": "Up" },
+		"p2-right-label": { "type": "string", "name": "Spieler 2: Taste Rechts", "default": "Right" }
+	}
+}
